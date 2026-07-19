@@ -1,0 +1,13 @@
+title: "张博一的个人博客"
+description: "这是我的第一个 GitHub Pages 博客"
+baseurl: ""
+url: "https://MieZhu188.github.io"
+
+theme: minima
+
+author:
+  name: "张博一"
+  email: "1783647080@qq.com"
+
+plugins:
+  - jekyll-feed
